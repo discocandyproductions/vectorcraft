@@ -2726,6 +2726,7 @@
 	Pointillize…	પોઇન્ટિલાઇઝ…
 	Points	પોઇન્ટ્સ
 	Points per segment	પ્રતિ સેગમેન્ટ પોઇન્ટ
+	Length:	લંબાઈ:
 	Points:	પોઇન્ટ્સ:
 	Points: clicks add free points	પોઇન્ટ્સ: ક્લિક મુક્ત પોઇન્ટ ઉમેરે છે
 	Polar Grid	પોલર ગ્રિડ
@@ -4829,6 +4830,8 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 	Repeat Objects	પુનરાવર્તિત ઑબ્જેક્ટ્સ
 @msg	`{path}` must be one of {_1}, not {got}	`{path}` એ {_1}માંથી એક હોવું જોઈએ, {got} નહીં
 	Path Length	પાથની લંબાઈ
+	Set Length	લંબાઈ સેટ કરો
+	Selection has no length to scale	પસંદગીમાં સ્કેલ કરવા માટે લંબાઈ નથી
 	Packaging Tools	પેકેજિંગ ટૂલ્સ
 	Fold Lines	ફોલ્ડ લાઇન્સ
 	Make Cut Line	કટ લાઇન બનાવો
